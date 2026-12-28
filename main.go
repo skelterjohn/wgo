@@ -89,7 +89,7 @@ func main() {
 		}
 		w, err := getCurrentWorkspace()
 		orExit(err)
-		restore(w)
+		orExit(restore(w))
 	case "purge":
 		w, err := getCurrentWorkspace()
 		orExit(err)
