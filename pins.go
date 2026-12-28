@@ -174,8 +174,8 @@ func vendor(w *workspace, targets []string) {
 	}
 }
 
-func restore(w *workspace) {
+func restore(w *workspace) error {
 	cfgPath := filepath.Join(w.Root, ConfigDirName, "vendor.json")
 
-	vend.Restore(w.Root, cfgPath)
+	return vend.Restore(w.Root, cfgPath)
 }
